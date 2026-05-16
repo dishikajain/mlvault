@@ -1,0 +1,7 @@
+# Runtime
+click>=8.1
+rich>=13.0
+
+# Development / testing
+pytest>=7.4
+pytest-cov>=4.1
